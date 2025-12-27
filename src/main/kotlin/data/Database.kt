@@ -56,6 +56,14 @@ object DatabaseConfig {
             println("Creating/updating database schema...")
             transaction {
                 try {
+//                    SchemaUtils.drop(
+//                        AccountDeletions,
+//                        PasswordResets,
+//                        RefreshTokens,
+//                        Reminders,
+//                        Notes,
+//                        Users
+//                    )
                     SchemaUtils.createMissingTablesAndColumns(
                         Users,
                         Notes,

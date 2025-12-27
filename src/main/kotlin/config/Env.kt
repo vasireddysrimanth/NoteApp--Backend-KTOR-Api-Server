@@ -130,8 +130,8 @@ object Env {
                     else -> "postgres"
                 }),
                 password = getEnv("DB_PASSWORD", when (dbType.lowercase()) {
-                    "mysql" -> "root1234"
-                    else -> "root1234"
+                    "mysql" -> "12341234"
+                    else -> "12341234"
                 }),
                 type = dbType
             )
